@@ -1,0 +1,7 @@
+Running: xsim.dir/LIF_Neuron_Testbench_behav/xsimk.exe -simmode gui -wdb LIF_Neuron_Testbench_behav.wdb -simrunnum 0 -socket 54229
+Design successfully loaded
+Design Loading Memory Usage: 28584 KB (Peak: 28584 KB)
+Design Loading CPU Usage: 483 ms
+Simulation completed
+Simulation Memory Usage: 29644 KB (Peak: 29644 KB)
+Simulation CPU Usage: 531 ms

@@ -1,0 +1,18 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Jan 26 11:11:21 2026
+# Process ID: 25256
+# Current directory: F:/ACDEMIC/SNN/SNN/LIF_Neuron
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent19540 F:\ACDEMIC\SNN\SNN\LIF_Neuron\LIF_Neuron.xpr
+# Log file: F:/ACDEMIC/SNN/SNN/LIF_Neuron/vivado.log
+# Journal file: F:/ACDEMIC/SNN/SNN/LIF_Neuron\vivado.jou
+#-----------------------------------------------------------
+start_guopopen_project F:/ACDEMIC/SNN/SNN/LIF_Neuron/LIF_Neuron.xpr
+update_compile_order -fileset sources_1
+ve_project_as lif_mine F:/ACDEMIC/SNN/mine/lif/lif_mine -force
+launch_simulation
+open_wave_config F:/ACDEMIC/SNN/SNN/LIF_Neuron/LIF_Neuron_Testbench_behav.wcfg
+source LIF_Neuron_Testbench.tcl
+close_sim

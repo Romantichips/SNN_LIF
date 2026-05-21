@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Work/FPGA/LIF_Neuron/LIF_Neuron.srcs/sources_1/new/LIF_Neuron.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LIF_Neuron
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Work/FPGA/LIF_Neuron/LIF_Neuron.srcs/sim_1/new/LIF_Neuron_Testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LIF_Neuron_Testbench
